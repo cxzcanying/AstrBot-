@@ -1,0 +1,7 @@
+name: astrbot_plugin_weapon_lookup
+display_name: 载具装备查询
+desc: 通过 /查询 <载具或装备名> 输出简要介绍、公开参数和 LLM 总结的简短研发历程，并审核过滤敏感扩展内容
+help: 使用 /查询 <载具或装备名>
+version: v0.1.0
+author: local
+repo: ""

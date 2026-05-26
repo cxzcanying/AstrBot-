@@ -1,0 +1,43 @@
+{
+  "provider_id": {
+    "description": "指定 LLM Provider ID",
+    "type": "string",
+    "default": "",
+    "hint": "留空时优先使用当前会话 Provider，再回退到第一个可用 Provider。"
+  },
+  "active_session_umo": {
+    "description": "活动会话 UMO",
+    "type": "string",
+    "default": "",
+    "hint": "通过 /绑定查询会话 写入。留空时所有会话都可使用 /查询；填写后仅该会话响应。"
+  },
+  "wiki_source_hint": {
+    "description": "资料口径提示",
+    "type": "string",
+    "default": "优先参考公开 Wiki、百科和公开资料口径；不确定的数据写“不详”，不要编造。",
+    "hint": "插件本身不直接联网抓取 Wiki。这里用于约束模型按公开资料口径输出。"
+  },
+  "max_output_chars": {
+    "description": "最大输出字数",
+    "type": "int",
+    "default": 900,
+    "slider": {
+      "min": 300,
+      "max": 2000,
+      "step": 100
+    },
+    "hint": "超过长度会截断，避免刷屏。"
+  },
+  "empty_query_message": {
+    "description": "空查询提示",
+    "type": "string",
+    "default": "请使用：/查询 <载具或装备名>",
+    "hint": "用户没有填写查询对象时发送。"
+  },
+  "failure_message": {
+    "description": "失败提示",
+    "type": "string",
+    "default": "查询失败：当前没有可用模型或模型返回为空。",
+    "hint": "LLM 调用失败时发送。"
+  }
+}
