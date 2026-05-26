@@ -96,4 +96,4 @@ astrbot_plugin_weapon_lookup/
 
 ## 许可证
 
-未指定。提交公开仓库前建议补充许可证文件。
+本项目使用 Apache License 2.0，详见 `LICENSE`。
